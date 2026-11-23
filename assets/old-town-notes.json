@@ -1,0 +1,57 @@
+[
+  {
+    "title": "Old Town background notes",
+    "conversation_id": "demo-old-town-background-notes",
+    "create_time": 1774954800,
+    "update_time": 1774954860,
+    "current_node": "notes",
+    "mapping": {
+      "root": {
+        "id": "root",
+        "parent": null,
+        "children": [
+          "prompt"
+        ],
+        "message": null
+      },
+      "prompt": {
+        "id": "prompt",
+        "parent": "root",
+        "children": [
+          "notes"
+        ],
+        "message": {
+          "id": "prompt",
+          "author": {
+            "role": "user"
+          },
+          "create_time": 1774954800,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "What observations should I bring to an interview about Old Town?"
+            ]
+          }
+        }
+      },
+      "notes": {
+        "id": "notes",
+        "parent": "prompt",
+        "children": [],
+        "message": {
+          "id": "notes",
+          "author": {
+            "role": "assistant"
+          },
+          "create_time": 1774954860,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Start with details a guest can react to, such as the market entrance, the route to the bus stop, and a corner where people still stop to talk. Ask each guest what they remember and how they use those places now."
+            ]
+          }
+        }
+      }
+    }
+  }
+]
