@@ -1,19 +1,32 @@
-Keep the **Old Town interview** open. The controls below the message box apply to the next message you send.
+Keep **Old Town interview** open. Use the composer to direct the next reply and the message controls to reuse or revise earlier work.
 
-## Choose a model or add an image
+## Direct the next reply
 
-- Open the model selector to choose one of your configured LLM connections. Use the neighboring selector for a reusable [model preset](https://github.com/experdot/pointer/wiki/Model-Presets).
-- Use **Add image**, paste an image, or drag one into the composer. Choose a model that accepts image input. To ground the interview in a setting, try attaching a photo of a street corner and asking which details might prompt a good question.
-- Press **Enter** to submit and **Shift+Enter** for a new line. While an answer streams, select **Stop** to end generation. If your provider supplies reasoning content, Pointer can display it alongside the answer.
+- Select a connection using the model selector under the message box. The neighboring selector applies a reusable system prompt and sampling settings. [Set up the Podcast outline preset](https://github.com/experdot/pointer/wiki/Model-Presets)
+- Press **Enter** to send and **Shift+Enter** to add a line break. If your provider supplies reasoning, Pointer shows it in the separate **Reasoning** section. You can fold or reopen it independently.
+- When the composer is idle, select **Add image**, paste an image, or drag one into the box. Use a model that accepts images. For this interview, ask an image-capable model what details in a reference photo might prompt a good question. Click an attached image to inspect it. The viewer supports zooming, rotation, and resetting the view.
 
-## Queue a follow-up
+## Reuse and revise messages
 
-1. While an answer is still generating, type a text follow-up, such as `Suggest one follow-up question for each guest.`
-2. Press **Enter** to queue the message. Select the hourglass next to **Stop** to open **Message queue**.
-3. In the drawer, edit or delete a pending prompt, add another, or clear pending prompts. For the branch walkthrough, you can clear the practice follow-up so you have one question and one answer to start from.
+- Right-click a message and choose **Copy** to copy its text. Select a passage first to copy just that passage. The copy icon below a message copies the entire message.
+- Use **Quote** from the same menu to insert a selected passage or message into the composer. For example, quote the shop owner's part of the outline and ask for a concrete opening question.
+- Select the edit icon, or choose **Actions → Edit** in the context menu. **Save** updates the message in place. **Save and resend** on a user message creates a new question and answer path. **Esc** cancels the edit. [Compare revised prompts and answers](https://github.com/experdot/pointer/wiki/Conversation-Branches)
+- The actions menu also offers **Retry** for completed assistant replies and **Continue generating** when the active path ends on a user message. Deleting a message removes that message and the replies or follow-ups descended from it. Use the branch counter to check the path before confirming.
 
-![The Message queue drawer with a pending follow-up prompt while the first Old Town answer is streaming](https://raw.githubusercontent.com/wiki/experdot/pointer/assets/message-queue.png)
+## Queue a follow-up while a reply streams
 
-Each conversation has its own queue. Pointer sends queued prompts in order when that conversation is idle. If **Resume queue** appears after stopping a generation, select it when you are ready to send the remaining prompts. Add images after the ongoing generation finishes.
+1. While the model is answering, type `Suggest one follow-up question for each guest.` and press **Enter**. The text enters the current conversation's queue.
+2. Select the hourglass beside **Stop**. Its badge shows how many prompts are waiting. In the drawer you can append another prompt, edit or remove an item, or clear the pending list.
+3. When the conversation becomes idle, Pointer sends pending prompts in order. Select **Stop** to interrupt the reply and pause the queue. When the main button shows **Resume queue**, use it to continue sending.
+
+![The Message queue drawer with a follow-up ready while the first Old Town answer streams](https://raw.githubusercontent.com/wiki/experdot/pointer/assets/message-queue.png)
+
+The queue is stored with the workspace and belongs to its conversation. Queue entries contain text. To send an image, wait until the chat is idle and add the attachment in the composer.
+
+## Work with a table or code block
+
+When you ask for a running order later in this tutorial, ask for a Markdown table. Hover over the table and choose **View table in full screen** to read and export it. The viewer offers **Copy Markdown**, **Export CSV**, and image export. Code blocks have copy and download buttons. Pointer also renders math and Mermaid diagrams when the model returns them in Markdown.
+
+![The Old Town recording order in the full-screen table viewer with Markdown copy and CSV export controls](https://raw.githubusercontent.com/wiki/experdot/pointer/assets/case-table-viewer.png)
 
 **Next** [Generate and compare another outline](https://github.com/experdot/pointer/wiki/Conversation-Branches)

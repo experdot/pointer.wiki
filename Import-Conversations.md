@@ -1,23 +1,42 @@
-Bring earlier research into **Podcast planning** so you can search it alongside the new interview. Follow the steps with this [fictional Old Town notes file](https://raw.githubusercontent.com/wiki/experdot/pointer/assets/old-town-notes.json). Save it as `old-town-notes.json`.
+Bring earlier research into **Podcast planning** so you can search it alongside the new interview. Follow the first exercise with the [fictional Old Town notes file](https://raw.githubusercontent.com/wiki/experdot/pointer/assets/old-town-notes.json). Save it as `old-town-notes.json`.
 
-## Import the notes
+## Import the sample notes
 
 1. Open **Settings → Data → Import from another platform**.
-2. Pick or drag in the JSON file. Pointer detects the format and shows the available conversations.
-3. Select **Old Town background notes** and choose **Podcast planning** in **Destination folder**.
-4. Select **Import 1 conversation**. Check the result and select **Done**.
-5. Return to Explorer and open the notes in your chosen folder. Search for `bus stop` to find a detail in the imported research notes.
+2. Pick or drag in the JSON file. Pointer detects the format and lists the conversations it found.
+3. Leave **Old Town background notes** selected. Open **Destination folder** and choose **Podcast planning**. Selecting an existing folder keeps related conversations together. You can also enter a name for a new folder.
+4. Select **Import 1 conversation**, check the result, and select **Done**.
+5. Open the notes in Explorer. Find the phrase `bus stop` and keep the notes tab open beside the interview.
 
-![Import preview with one ChatGPT-format Old Town background notes conversation selected and Podcast planning as the destination](https://raw.githubusercontent.com/wiki/experdot/pointer/assets/import-conversations.png)
+![ChatGPT-format import preview with Old Town background notes selected and Podcast planning as the destination](https://raw.githubusercontent.com/wiki/experdot/pointer/assets/import-conversations.png)
 
-## Use an export you already have
+For a larger file, use the title search or date filter in the preview, then review the checkboxes and selected count. The result screen reports imported, skipped, or failed items. Use the details there to inspect any failed file.
 
-| Source | File to select |
+## Choose the file that matches your source
+
+| Source | Choose |
 | --- | --- |
-| ChatGPT | The conversation JSON file from the extracted ChatGPT data export, commonly `conversations.json`. |
-| DeepSeek | A supported conversation JSON file. For the newer export with `chat_session_index.json`, extract the archive first, keep the sibling `chat_sessions` folder in place, and select the index file. |
-| Older Pointer exports | The legacy conversations-only JSON file. |
+| ChatGPT | The conversation JSON from the extracted data export, commonly `conversations.json`. The preview lists individual chats. |
+| DeepSeek conversation export | A supported JSON file containing the conversation data. Choose the conversations you want when the preview lists more than one. |
+| DeepSeek export with an index | The extracted `chat_session_index.json` alongside its `chat_sessions` folder. |
+| Older Pointer chat-only exports | The legacy conversations-only JSON. |
+| Pointer JSON backup | Use **Settings → Data → Import data** for the backup created by **Export data**. [Restore a Pointer backup](https://github.com/experdot/pointer/wiki/Back-Up-and-Move-Data) |
 
-For the backup JSON created by the current **Export data** command, use the [Import data restore flow](https://github.com/experdot/pointer/wiki/Back-Up-and-Move-Data).
+## Import a DeepSeek export with an index
 
-**Next** [Share your preferred interview outline](https://github.com/experdot/pointer/wiki/Export-a-Conversation)
+1. Extract the archive. Keep the index and its session files in the same directory layout.
+
+   ```text
+   extracted-export/
+     chat_session_index.json
+     chat_sessions/
+       <session-id>.json
+   ```
+
+2. Choose **Import from another platform** and select **chat_session_index.json**. Pointer uses the index to show the conversation titles and counts.
+3. Select the conversations you need. For example, select **Old Town field notes** and clear **Old Town recording check**. Choose **Podcast planning** as the destination.
+4. Select **Import**. Pointer reads the session files for the chosen entries. If an entry fails because a file is missing, verify that its JSON is still under the sibling **chat_sessions** folder and retry that selection.
+
+![A DeepSeek index with two listed chats, one checked, and Podcast planning as the destination](https://raw.githubusercontent.com/wiki/experdot/pointer/assets/import-deepseek-index.png)
+
+**Next** [Export the interview material you want to share](https://github.com/experdot/pointer/wiki/Export-a-Conversation)

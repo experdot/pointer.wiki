@@ -1,19 +1,32 @@
-Try two approaches to your **Old Town interview** while keeping both answers available. The example compares a timeline with an outline built around three guests.
+Keep both versions of the **Old Town interview** outline while you decide which one to develop. The example compares a timeline with an outline organized around the resident, shop owner, and planner.
 
 ## Generate a second answer
 
-1. Find the AI reply you want to revisit and select **Retry** below it.
-2. When the new answer is ready, look for the branch counter beside the model controls on the reply. For two choices, the counter shows **1/2** or **2/2**.
-3. Use the arrows beside the counter to switch back and forth. The conversation below that point follows the selected branch.
+1. Find the first AI reply. Select its circular-arrow **Retry** button, or right-click it and choose **Actions → Retry**.
+2. When the answer is ready, look for a counter such as **2/2** in the reply header. The left arrow shows the earlier answer. The right arrow returns to the newer one.
+3. Select the outline you want to develop. If you choose a different model or preset in the reply header, Pointer generates a sibling reply from that same prompt with the new selection.
 
-![Second answer selected in Old Town interview, with the branch arrows and 2/2 counter in the AI reply header](https://raw.githubusercontent.com/wiki/experdot/pointer/assets/conversation-branches.png)
+![The second answer selected, with the 2/2 counter and sibling arrows in the reply header](https://raw.githubusercontent.com/wiki/experdot/pointer/assets/conversation-branches.png)
 
-To try a different model for the same question, open the model selector on the existing AI reply and choose another configured connection. Pointer generates a sibling answer using that connection.
+An answer can have its own follow-ups. Switching at an earlier fork changes the path displayed below it. The composer sends new prompts with the history along the active path.
 
-## Continue from your preferred outline
+## Switch at an earlier fork
 
-Select the branch you want to develop and write a follow-up in the composer. Try `Give me one opening question for the shop owner.` The model receives the history along the active path. If you want to revisit the timeline later, return to its branch with the arrows on the earlier answer.
+Once the interview has several follow-ups, you can return to the first choice without scrolling. Click the count such as **(2/2)** beside the fork's number in the path bar. The drop-down shows the available answers and their titles or summaries. Select **Timeline outline** to revisit the first version, or **Guest perspectives** to return to the branch used for the rest of the tutorial.
 
-If the active path ends at a user message, choose **Continue generating** below that message to ask for a reply from that point. You can also find it under **Actions** in the message’s context menu.
+![The path-bar branch picker listing Timeline outline and Guest perspectives at the same fork](https://raw.githubusercontent.com/wiki/experdot/pointer/assets/branch-path-picker.png)
 
-**Next** [Give the interview outline a title and topic](https://github.com/experdot/pointer/wiki/Outline-and-Topics)
+The counter identifies a position among siblings. The up and down arrows at the far right of the bar move among visible messages on the chosen path. [Read and navigate a long conversation](https://github.com/experdot/pointer/wiki/Reading-Long-Conversations)
+
+## Branch from a revised question
+
+1. On the guest-perspectives branch, find a user prompt such as **Shop owner questions**.
+2. Click its edit icon. Change the prompt to `Give me one opening question about how deliveries changed.`
+3. Select **Save and resend**. The revised question and its reply form another branch. The earlier wording and the responses it led to stay available.
+4. Use the sibling arrows on the user message or the corresponding path-bar count to return to the branch with two opening questions.
+
+![Editing the Old Town follow-up with the separate Save and Save and resend buttons](https://raw.githubusercontent.com/wiki/experdot/pointer/assets/chat-edit-and-resend.png)
+
+**Save** updates the chosen message in place. Use **Save and resend** when you want to compare the wording and results side by side. If the active path ends at a user message, **Continue generating** below that message asks for a reply from that point.
+
+**Next** [Grow your preferred branch and review it one message at a time](https://github.com/experdot/pointer/wiki/Reading-Long-Conversations)

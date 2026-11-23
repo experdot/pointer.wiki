@@ -1,18 +1,38 @@
-Export the **Old Town interview** branch you want to share with a co-host. For the exercise, choose the version organized around the resident, shop owner, and planner.
+Share an outline or a few questions from **Old Town interview** with the co-host. Start on the guest-perspectives branch and check the visible answers before opening an export.
 
-## Export the active branch
+## Export an entire branch
 
-1. Open the chat and switch to your preferred branch.
-2. In the conversation header, choose **Export → Current branch messages**.
-3. In the export tab, choose **Markdown** and review the preview, including any follow-up messages you added to this branch. Use **Metadata options** to include details such as timestamps, model names, titles, or topics.
-4. Choose **Export → Download file** and save it as `old-town-interview.md`. To paste the result into another app, choose **Copy content**.
+1. In the conversation header, choose **Export → Current branch messages**.
+2. In the export tab, choose **Markdown** and review the preview. The branch is the one you started exporting. Opening an export from another branch lets you keep both previews in separate tabs.
+3. Use **Metadata options** to control timestamps, model names, model presets, message titles, topics, and reasoning. Review the result with the options you intend to share.
+4. Choose **Export → Download file** and save it as `old-town-interview.md`. **Copy content** puts the same output on the clipboard.
 
-![Export tab showing a Markdown preview of Old Town interview with the selected branch’s prompt and three-perspective answer](https://raw.githubusercontent.com/wiki/experdot/pointer/assets/export-a-branch.png)
+![Markdown preview for the guest-perspectives branch with the Export menu open](https://raw.githubusercontent.com/wiki/experdot/pointer/assets/export-a-branch.png)
 
-## Export a smaller selection
+## Choose a narrower or wider scope
 
-Use **Export → Custom selection** in the conversation header to pick individual messages. Select the messages and choose **Generate preview**. Review the preview again after changing your selection.
+| Selection mode | What to use it for |
+| --- | --- |
+| Current branch | Share the active path from its first prompt through its later follow-ups. |
+| All branches | Keep all the alternative paths in one export. |
+| Custom selection | Choose individual messages or an entire group of messages on the branch used to start the export. |
+| Topic messages | Choose a single named topic when the conversation has topics. |
 
-Messages, text snippets, code, and tables can be exported through their context menus. The available formats depend on the source. For example, use **CSV** for a table or **TXT** for a code block. The export editor offers **Edit** for supported formats. HTML previews can also be saved or copied as an image using the image options in the export menu.
+To prepare only **Guest questions**, choose **Export → Custom selection** from the chat. Clear **Select all**, select the checkbox beside **Guest questions**, and choose **Generate preview**. Check that the prompt and its two opening questions appear in the preview. The running order remains part of the chat.
 
-**Next** [Back up the full podcast workspace](https://github.com/experdot/pointer/wiki/Back-Up-and-Move-Data)
+![Custom selection with only Guest questions checked and its two messages in the Markdown preview](https://raw.githubusercontent.com/wiki/experdot/pointer/assets/export-custom-guest-questions.png)
+
+Changing the selection can make the preview stale. Generate it again before copying or downloading. Use **Edit** to refine supported output formats. If changing formats prompts you to discard edits, review the new preview before saving.
+
+## Export a passage, code block, or table
+
+| Source | How to start | Formats |
+| --- | --- | --- |
+| A whole message | Right-click it and open the **Export** submenu. | Markdown, TXT, HTML |
+| Selected text | Select a passage, then right-click and choose its export action. | Markdown, TXT, HTML |
+| A code block | Right-click inside the block and select the code export action. | Markdown, TXT, HTML |
+| A table | Right-click the table to open export options, or use **Export CSV** in the table viewer. | Markdown, TXT, HTML, CSV |
+
+Use the phone, tablet, desktop, or responsive controls to check the rendered preview. The export menu also offers **Download image** and **Copy image** for the rendered output.
+
+**Next** [Back up conversations and the settings you want to reuse](https://github.com/experdot/pointer/wiki/Back-Up-and-Move-Data)
